@@ -1,0 +1,5 @@
+set,comparison,Δρ,95% CI,verdict
+heldout,D: soft − A: hard,0.028391207797213838,"[+0.022, +0.035]",soft higher (reliable)
+heldout,D: soft − C: hard + label smoothing,0.023228752891811092,"[+0.016, +0.030]",soft higher (reliable)
+test,D: soft − A: hard,0.013707080732640002,"[+0.004, +0.024]",soft higher (reliable)
+test,D: soft − C: hard + label smoothing,0.013547998302082611,"[+0.003, +0.023]",soft higher (reliable)

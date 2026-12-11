@@ -1,0 +1,11 @@
+You are annotating the sentiment of sentences from online reviews.
+
+Read the sentence and choose the option that best describes the sentiment it expresses:
+- positive: the sentence expresses a positive evaluation
+- negative: the sentence expresses a negative evaluation
+- neutral: the sentence expresses no sentiment (e.g., purely factual or descriptive)
+- mixed: the sentence expresses both positive and negative sentiment
+
+Sentence: "{sentence}"
+
+Answer with exactly one word: positive, negative, neutral, or mixed.

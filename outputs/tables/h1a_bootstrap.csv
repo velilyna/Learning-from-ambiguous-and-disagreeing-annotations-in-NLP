@@ -1,0 +1,9 @@
+comparison,set,metric,1st,2nd,diff (2nd − 1st),95% CI,verdict
+A: hard → D: soft,heldout,accuracy,0.8135254101640657,0.8104575163398693,-0.003067893824196366,"[-0.0075, +0.0015]",2nd worse (within noise)
+A: hard → D: soft,heldout,macro_f1,0.7973028095162732,0.795177735193242,-0.0021250743230312175,"[-0.0070, +0.0030]",2nd worse (within noise)
+A: hard → D: soft,test,accuracy,0.7872685185185185,0.7893518518518519,0.002083333333333326,"[-0.0046, +0.0088]",2nd better (within noise)
+A: hard → D: soft,test,macro_f1,0.785484330426624,0.7879510513997247,0.0024667209731006334,"[-0.0042, +0.0094]",2nd better (within noise)
+C: hard + label smoothing → D: soft,heldout,accuracy,0.8121915432839802,0.8104575163398693,-0.0017340269441109557,"[-0.0061, +0.0029]",2nd worse (within noise)
+C: hard + label smoothing → D: soft,heldout,macro_f1,0.7955396268049895,0.795177735193242,-0.00036189161174748907,"[-0.0051, +0.0047]",2nd worse (within noise)
+C: hard + label smoothing → D: soft,test,accuracy,0.7854166666666667,0.7893518518518519,0.003935185185185208,"[-0.0023, +0.0104]",2nd better (within noise)
+C: hard + label smoothing → D: soft,test,macro_f1,0.78360474051258,0.7879510513997247,0.004346310887144655,"[-0.0021, +0.0109]",2nd better (within noise)

@@ -1,0 +1,291 @@
+text_id,case,sentence,gold_label,votes neg/neu/pos/mix,A: p(neg/neu/pos),D: p(neg/neu/pos)
+r1-0000312,hard_confident_error_3of5,I flew there to surprise my mother who had just got engaged while vacationing in the area.,positive,0/2/3/0,0.00 / 0.95 / 0.04,0.03 / 0.75 / 0.22
+r1-0000556,hard_confident_error_3of5,"This place is the epitome of ""dive"".",negative,3/1/1/0,0.03 / 0.01 / 0.96,0.06 / 0.13 / 0.81
+r1-0000670,hard_confident_error_3of5,"I ordered the rib eye pho, I may not be an expert but I have had pho at more than 20 places in Las Vegas and LA including staples like Pho Kim Long.",positive,0/1/3/1,0.00 / 0.95 / 0.05,0.06 / 0.77 / 0.18
+r1-0000836,hard_confident_error_3of5,We flew in to Vegas and had a six hour layover.,negative,3/0/2/0,0.00 / 0.98 / 0.02,0.05 / 0.84 / 0.12
+r1-0001119,hard_confident_error_3of5,"Expect a line if you come here on the weekends, unless you are a very early riser!",neutral,1/3/0/1,0.94 / 0.03 / 0.03,0.68 / 0.15 / 0.17
+r1-0001366,hard_confident_error_3of5,I have been a customer at this location a few times due to convenience since it is literally right behind my house.,neutral,0/3/2/0,0.00 / 0.08 / 0.92,0.04 / 0.18 / 0.78
+r1-0001459,hard_confident_error_3of5,It was not my phone it was the service that Sprint provided.,negative,3/2/0/0,0.02 / 0.97 / 0.02,0.13 / 0.78 / 0.09
+r1-0002769,hard_confident_error_3of5,They would not do the work for me without replacing all 4 tires (safety/liability concerns.),neutral,2/3/0/0,0.95 / 0.04 / 0.02,0.80 / 0.13 / 0.06
+r1-0003026,hard_confident_error_3of5,I have better than average credit rating.,neutral,0/3/2/0,0.01 / 0.08 / 0.92,0.04 / 0.23 / 0.73
+r1-0003781,hard_confident_error_3of5,Should be after sun rise donuts.,positive,0/2/3/0,0.01 / 0.96 / 0.03,0.06 / 0.81 / 0.12
+r1-0003969,hard_confident_error_3of5,Def can be split between a few ppl.,positive,0/2/3/0,0.01 / 0.93 / 0.06,0.06 / 0.78 / 0.16
+r1-0004014,hard_confident_error_3of5,Looked at the Yelp rating and was excited to try this restaurant with my kids.,neutral,0/3/2/0,0.00 / 0.06 / 0.94,0.02 / 0.22 / 0.76
+r1-0005570,hard_confident_error_3of5,I was SO excited about trying this place because of reading the great story in the Wynn magazine about the new chef bringing fresh new flavors.,neutral,0/3/2/0,0.00 / 0.03 / 0.97,0.02 / 0.16 / 0.82
+r1-0005579,hard_confident_error_3of5,When it comes time to buy some rental property...guess when we are going?,positive,0/2/3/0,0.00 / 0.94 / 0.05,0.05 / 0.73 / 0.22
+r1-0006396,hard_confident_error_3of5,Jesus freak picks me up and GOES OUT OF HIS WAY TO DRIVE BY HIS CHURCH on the way to the mechanic shop!!,positive,1/0/3/1,0.95 / 0.03 / 0.02,0.82 / 0.09 / 0.09
+r1-0007194,hard_confident_error_3of5,We decided to get take out so we could veg out at home.,positive,0/2/3/0,0.00 / 0.97 / 0.03,0.04 / 0.79 / 0.18
+r1-0007314,hard_confident_error_3of5,"She said ""well it's just the way we do things.""",negative,3/2/0/0,0.06 / 0.93 / 0.01,0.20 / 0.71 / 0.09
+r1-0007653,hard_confident_error_3of5,The ramyun were decent sizes.,neutral,0/3/1/1,0.00 / 0.00 / 1.00,0.04 / 0.06 / 0.90
+r1-0007904,hard_confident_error_3of5,The manager came by and I made a casual comment about them.,positive,0/1/3/1,0.01 / 0.94 / 0.05,0.11 / 0.72 / 0.17
+r1-0009441,hard_confident_error_3of5,I waited patiently at the counter for my order and  had a good view of the kitchen.,neutral,0/3/2/0,0.00 / 0.04 / 0.96,0.03 / 0.13 / 0.84
+r1-0009890,hard_confident_error_3of5,"After hearing everyone's excitement about the new GameWorks opening up and seeing the sign posted inside of TownSquare for over a year, I thought this place was going to be spectacular.",neutral,0/3/2/0,0.01 / 0.06 / 0.93,0.05 / 0.21 / 0.74
+r1-0010349,hard_confident_error_3of5,The issue was that the other body shop had failed to use the plastic clips that attach the actual aluminum bumper to the bumper cover.,neutral,2/3/0/0,0.98 / 0.01 / 0.00,0.82 / 0.12 / 0.06
+r1-0010436,hard_confident_error_3of5,There's also a back entrance off of the lot.,positive,1/1/3/0,0.00 / 0.98 / 0.02,0.03 / 0.84 / 0.13
+r1-0011576,hard_confident_error_3of5,He ensured that he will take care of it.,neutral,0/3/1/1,0.00 / 0.09 / 0.90,0.02 / 0.19 / 0.79
+r1-0012077,hard_confident_error_3of5,My son bought a beautiful kitchen table set there when their house was built.,neutral,2/3/0/0,0.00 / 0.09 / 0.90,0.02 / 0.21 / 0.77
+r1-0012174,hard_confident_error_3of5,"I was, quite literally, hysterical, exhausted from the fear at night and constant cleaning up from him during the day, quite irrational, actually.",neutral,2/3/0/0,0.94 / 0.05 / 0.01,0.76 / 0.18 / 0.06
+r1-0012726,hard_confident_error_3of5,"I ordered the Teryaki Flank Steak, cooked medium.",positive,0/2/3/0,0.00 / 0.98 / 0.01,0.04 / 0.85 / 0.11
+r1-0013671,hard_confident_error_3of5,Alone.,negative,3/1/1/0,0.01 / 0.97 / 0.02,0.09 / 0.81 / 0.09
+r1-0014734,hard_confident_error_3of5,I think my bf's entree was the salmon but it sadly limped in the shadows of my scallop.,positive,2/0/3/0,0.92 / 0.05 / 0.03,0.74 / 0.12 / 0.14
+r1-0015299,hard_confident_error_3of5,"up to several several hundred dollars (Arai, Shoei, etc.).",positive,1/1/3/0,0.00 / 0.98 / 0.02,0.07 / 0.83 / 0.10
+r1-0015343,hard_confident_error_3of5,"Today July 15, 2012, we went back driving all the way from Peoria and arrived at 4:46PM, and the sign said, ""Hot Baguette"" yum!",neutral,0/3/1/1,0.00 / 0.02 / 0.98,0.03 / 0.12 / 0.85
+r1-0016080,hard_confident_error_3of5,There's also a side entrance to avoid getting IDed through the idarts entrance.,positive,0/2/3/0,0.01 / 0.95 / 0.04,0.08 / 0.74 / 0.18
+r1-0016232,hard_confident_error_3of5,"Currently, the two are separately owned and run, but there is a little bit of a relationship there as you can see.",positive,0/2/3/0,0.02 / 0.96 / 0.02,0.12 / 0.74 / 0.14
+r1-0016711,hard_confident_error_3of5,Good thing the cooks can joke around and have fun while everyone is waiting for their food.,negative,3/0/0/2,0.08 / 0.01 / 0.91,0.16 / 0.07 / 0.76
+r1-0016965,hard_confident_error_3of5,Shortly after another mobile app customer comes in and gets her order quickly.,neutral,1/3/1/0,0.02 / 0.08 / 0.91,0.05 / 0.29 / 0.65
+r1-0017562,hard_confident_error_3of5,The prices are in expensive for the quality of food too.,positive,2/0/3/0,0.98 / 0.01 / 0.01,0.84 / 0.04 / 0.11
+r1-0018080,hard_confident_error_3of5,"Ok, I don't typically write reviews but I would like to share my experience as it may help someone else looking for doctors.",positive,1/1/3/0,0.00 / 0.95 / 0.05,0.06 / 0.77 / 0.18
+r1-0018666,hard_confident_error_3of5,When I was done wanted to clear my plate.,positive,0/2/3/0,0.01 / 0.91 / 0.09,0.06 / 0.69 / 0.25
+r1-0018855,hard_confident_error_3of5,Last night we went to see the Doobie Brothers and Chicago.,positive,0/2/3/0,0.00 / 0.97 / 0.03,0.02 / 0.83 / 0.14
+r1-0019520,hard_confident_error_3of5,We have been Porsche owners for the past 30 years... most recently a Cayenne Turbo.,positive,2/0/3/0,0.00 / 0.91 / 0.09,0.02 / 0.76 / 0.22
+r1-0020202,hard_confident_error_3of5,There is nothing else to say!!!,positive,0/2/3/0,0.01 / 0.91 / 0.07,0.11 / 0.72 / 0.16
+r1-0021337,hard_confident_error_3of5,"We're great tenants and keep the places we stay clean and in order and always pay our rent on time, if not early.",neutral,0/3/2/0,0.00 / 0.04 / 0.95,0.03 / 0.18 / 0.80
+r1-0021453,hard_confident_error_3of5,This was our first time trying Indian food so we weren't sure what to order.,positive,0/1/3/1,0.00 / 0.98 / 0.01,0.07 / 0.82 / 0.11
+r1-0022235,hard_confident_error_3of5,Trust me!,positive,1/1/3/0,0.00 / 0.92 / 0.08,0.03 / 0.64 / 0.33
+r1-0023163,hard_confident_error_3of5,So I will start this off with I don't like pizza at all!,neutral,2/3/0/0,0.99 / 0.01 / 0.00,0.77 / 0.19 / 0.04
+r1-0028187,hard_confident_error_3of5,"As someone else stated, there was a resort fee.",negative,3/2/0/0,0.03 / 0.96 / 0.01,0.14 / 0.78 / 0.08
+r1-0028306,hard_confident_error_3of5,"They took off plate covers, checked the wires and put the covers back on.",positive,2/0/3/0,0.01 / 0.93 / 0.06,0.06 / 0.77 / 0.17
+r1-0028867,hard_confident_error_3of5,"I tell him I don't have it, and he says that i must produce it, along with my family member.",negative,3/2/0/0,0.06 / 0.91 / 0.03,0.19 / 0.68 / 0.13
+r1-0030176,hard_confident_error_3of5,Its not every day you come across some one who is 1.,positive,1/0/3/1,0.04 / 0.93 / 0.03,0.12 / 0.76 / 0.12
+r1-0030435,hard_confident_error_3of5,Busiest place around so be ready for a wait at any time.,neutral,2/3/0/0,0.93 / 0.06 / 0.01,0.73 / 0.15 / 0.11
+r1-0031110,hard_confident_error_3of5,"We ordered the Morimoto sushi appetizer, but no towels for us.",neutral,1/3/1/0,0.97 / 0.02 / 0.01,0.82 / 0.11 / 0.07
+r1-0032257,hard_confident_error_3of5,"The setting, as mentioned above, was in the Grand Canal Shoppes under the ""sky"".",positive,0/1/3/1,0.00 / 0.98 / 0.01,0.05 / 0.86 / 0.10
+r1-0033206,hard_confident_error_3of5,"The service for departing passengers is pretty standard, no bad comments.",neutral,1/3/1/0,0.01 / 0.04 / 0.95,0.07 / 0.12 / 0.81
+r1-0034205,hard_confident_error_3of5,PS: try the fresh wasabi.,neutral,0/3/2/0,0.00 / 0.03 / 0.97,0.02 / 0.19 / 0.79
+r1-0035680,hard_confident_error_3of5,We sat immediately and waters were later brought to the table as usual.,neutral,0/3/2/0,0.00 / 0.07 / 0.92,0.03 / 0.26 / 0.71
+r1-0037375,hard_confident_error_3of5,"As I was in Tempe recently, I saw a Kyoto bowl calling my name.",positive,0/1/3/1,0.00 / 0.91 / 0.09,0.04 / 0.72 / 0.25
+r1-0038342,hard_confident_error_3of5,"I had the 1/4 lb combo with cheese, tomato and lettuce; onion rings and a Coke.",positive,0/2/3/0,0.00 / 0.99 / 0.01,0.03 / 0.86 / 0.11
+r1-0038672,hard_confident_error_3of5,They will never leave you alone.,neutral,1/3/1/0,0.98 / 0.01 / 0.01,0.88 / 0.07 / 0.05
+r1-0039612,hard_confident_error_3of5,KnoW i am disabled with m s and am quite use to seeing drs.,negative,3/2/0/0,0.02 / 0.96 / 0.02,0.19 / 0.73 / 0.08
+r1-0040229,hard_confident_error_3of5,met my bookclub for our monthly discussion and didn't have high expectations of the place.,negative,3/2/0/0,0.05 / 0.94 / 0.02,0.30 / 0.59 / 0.12
+r1-0041654,hard_confident_error_3of5,My one other criticism is that the chicken (in the tacos) and the beef (medalions) could have done with some salt.,positive,2/0/3/0,0.99 / 0.00 / 0.00,0.84 / 0.04 / 0.13
+r1-0041912,hard_confident_error_3of5,It has been a while that this restaurant has closed for renovation.,negative,3/2/0/0,0.07 / 0.92 / 0.01,0.19 / 0.74 / 0.07
+r1-0041969,hard_confident_error_3of5,Maybe it's conveniently located to them?,positive,2/0/3/0,0.00 / 0.94 / 0.05,0.05 / 0.75 / 0.20
+r1-0043472,hard_confident_error_3of5,We had dinner here Sunday night.,positive,0/1/3/1,0.00 / 0.97 / 0.03,0.02 / 0.85 / 0.13
+r1-0043603,hard_confident_error_3of5,I recommend that you bring sandals for the shower.,positive,1/1/3/0,0.00 / 0.94 / 0.05,0.07 / 0.75 / 0.17
+r1-0044221,hard_confident_error_3of5,Best florist in Scottsdale my ass!,negative,3/0/2/0,0.02 / 0.00 / 0.98,0.04 / 0.03 / 0.93
+r1-0045218,hard_confident_error_3of5,"Anyway, my wife ordered the seafood hot pot.",positive,0/2/3/0,0.00 / 0.98 / 0.02,0.03 / 0.85 / 0.12
+r1-0045281,hard_confident_error_3of5,Soup was on par with Cup O Noodles broth.,neutral,1/3/1/0,0.05 / 0.02 / 0.93,0.08 / 0.12 / 0.80
+r1-0045591,hard_confident_error_3of5,Fatty tuna - absolutely.,neutral,0/3/1/1,0.94 / 0.01 / 0.04,0.76 / 0.09 / 0.15
+r1-0046871,hard_confident_error_3of5,We signed.,positive,0/2/3/0,0.00 / 0.98 / 0.02,0.03 / 0.85 / 0.12
+r1-0048010,hard_confident_error_3of5,"Parking...of course, anywhere in Phoenix is not convenient parking.",neutral,1/3/0/1,0.97 / 0.02 / 0.01,0.80 / 0.13 / 0.06
+r1-0048662,hard_confident_error_3of5,"we didn't mean to rush you, just to let you know we are ready to order.""",positive,1/1/3/0,0.03 / 0.93 / 0.04,0.16 / 0.69 / 0.15
+r1-0049337,hard_confident_error_3of5,So originally was really excited to try this place.,neutral,0/3/1/1,0.00 / 0.08 / 0.92,0.03 / 0.27 / 0.69
+r1-0050133,hard_confident_error_3of5,It really shows and I look forward to correcting my spinal issues with Arcadia Health and Wellness.,neutral,0/3/2/0,0.01 / 0.02 / 0.97,0.05 / 0.14 / 0.81
+r1-0050782,hard_confident_error_3of5,Spend some time looking over the beer menu.,positive,0/1/3/1,0.00 / 0.97 / 0.03,0.03 / 0.81 / 0.16
+r1-0050964,hard_confident_error_3of5,And I've never even had one of their famous hotdogs.,positive,1/1/3/0,0.03 / 0.92 / 0.05,0.12 / 0.74 / 0.14
+r1-0050965,hard_confident_error_3of5,He was sent next door.,positive,0/2/3/0,0.00 / 0.98 / 0.02,0.05 / 0.85 / 0.10
+r1-0051048,hard_confident_error_3of5,"After reading the reviews, I was excited to try the King's Kitchen.",neutral,0/3/2/0,0.00 / 0.04 / 0.96,0.02 / 0.22 / 0.77
+r1-0051395,hard_confident_error_3of5,I was also referred to the Tempe office which I had the same experience.,positive,1/1/3/0,0.00 / 0.96 / 0.04,0.03 / 0.79 / 0.17
+r1-0051996,hard_confident_error_3of5,There is a difference between substitution and down grading the order.,negative,3/2/0/0,0.03 / 0.95 / 0.02,0.14 / 0.75 / 0.11
+r1-0052168,hard_confident_error_3of5,Cons.,neutral,2/3/0/0,0.99 / 0.01 / 0.01,0.84 / 0.08 / 0.08
+r1-0052192,hard_confident_error_3of5,So I'm late for my appointment & I'm starving!!,negative,3/1/1/0,0.06 / 0.92 / 0.02,0.23 / 0.64 / 0.13
+r1-0052528,hard_confident_error_3of5,"Additionally, before the battery actually went bad, I had taken it in for corrosion.",negative,3/2/0/0,0.08 / 0.91 / 0.02,0.22 / 0.70 / 0.08
+r1-0052556,hard_confident_error_3of5,"If you plan to visit Tako you have 2 choices.... waaay advanced reservations or a late, late night meal.",positive,1/1/3/0,0.01 / 0.90 / 0.08,0.07 / 0.67 / 0.26
+r1-0054464,hard_confident_error_3of5,"Once our server did greet us, we were starving and put in our order immediately.",negative,3/2/0/0,0.01 / 0.06 / 0.93,0.09 / 0.10 / 0.82
+r1-0054784,hard_confident_error_3of5,Dr. Larson was my doctor.,positive,0/2/3/0,0.00 / 0.96 / 0.04,0.02 / 0.85 / 0.13
+r1-0055005,hard_confident_error_3of5,We were staying at Embassy Suites around the corner so just did gyro plates to go.,positive,1/1/3/0,0.00 / 0.97 / 0.03,0.04 / 0.83 / 0.14
+r1-0055340,hard_confident_error_3of5,Dr. McNeely had to rebuild the tooth underneath in order to reattach another crown.,positive,1/1/3/0,0.06 / 0.92 / 0.02,0.16 / 0.74 / 0.10
+r1-0056025,hard_confident_error_3of5,"Now, the best part...",neutral,0/3/2/0,0.00 / 0.10 / 0.90,0.04 / 0.24 / 0.72
+r1-0056136,hard_confident_error_3of5,One thing I learned last night: make sure the locksmith you call is licensed.,negative,3/0/1/1,0.02 / 0.93 / 0.05,0.11 / 0.74 / 0.15
+r1-0056746,hard_confident_error_3of5,"Sake, BOMB!",neutral,1/3/0/1,0.02 / 0.02 / 0.97,0.10 / 0.21 / 0.69
+r1-0056823,hard_confident_error_3of5,"Perry B.
+
+P.S.",positive,0/2/3/0,0.01 / 0.97 / 0.02,0.05 / 0.84 / 0.11
+r1-0057017,hard_confident_error_3of5,Grady,positive,0/2/3/0,0.01 / 0.97 / 0.02,0.05 / 0.85 / 0.10
+r1-0057440,hard_confident_error_3of5,I don't have time to spend half a day in the gym socializing.,negative,3/2/0/0,0.07 / 0.91 / 0.01,0.28 / 0.65 / 0.08
+r1-0057496,hard_confident_error_3of5,Not for the faint of heart.,neutral,1/3/0/1,0.96 / 0.03 / 0.00,0.85 / 0.11 / 0.04
+r1-0057575,hard_confident_error_3of5,Pshh.,negative,3/2/0/0,0.04 / 0.94 / 0.01,0.19 / 0.73 / 0.08
+r1-0057694,hard_confident_error_3of5,"However, if you have ever been to this place, you know how spacious and large it is.",neutral,2/3/0/0,0.00 / 0.05 / 0.95,0.04 / 0.20 / 0.76
+r1-0058281,hard_confident_error_3of5,Better service from Cox!,negative,3/0/2/0,0.08 / 0.00 / 0.91,0.30 / 0.04 / 0.66
+r1-0058583,hard_confident_error_3of5,It was very stressful having to manage everything needed to move all our stuff.,neutral,2/3/0/0,0.96 / 0.04 / 0.01,0.82 / 0.12 / 0.06
+r1-0059366,hard_confident_error_3of5,The hotel is described as an off strip hotel but a 2 min walk around the corner you are on the strip.,positive,0/2/3/0,0.01 / 0.93 / 0.06,0.07 / 0.74 / 0.19
+r1-0059414,hard_confident_error_3of5,I did see a part of town I was unfamiliar with.,positive,0/2/3/0,0.02 / 0.96 / 0.02,0.11 / 0.77 / 0.11
+r1-0059439,hard_confident_error_3of5,I kinda would have thought it would have been all breast??,negative,3/2/0/0,0.06 / 0.93 / 0.02,0.20 / 0.71 / 0.09
+r1-0059850,hard_confident_error_3of5,I think it has merit and I think those researching TruFusion should read it.,neutral,0/3/2/0,0.00 / 0.03 / 0.96,0.02 / 0.15 / 0.83
+r1-0059879,hard_confident_error_3of5,I have come to this location about 50 times and I may have a problem when it comes to coffee and Starbucks.,positive,0/0/3/2,0.93 / 0.05 / 0.01,0.75 / 0.14 / 0.12
+r1-0060170,hard_confident_error_3of5,"On a recent dinner visit I got the chocolate fondue which came with possibly pre-made cinnamon bread slices, strawberries, and a plethora of apples and pears.",positive,0/1/3/1,0.00 / 0.94 / 0.06,0.04 / 0.72 / 0.24
+r1-0061563,hard_confident_error_3of5,"So, after relocating to Charlotte I was excited when I first noticed an Asian restaurant on the way home from my office.",neutral,0/3/2/0,0.00 / 0.06 / 0.94,0.02 / 0.19 / 0.79
+r1-0061724,hard_confident_error_3of5,"So, the meal came with fries and cold slaw, but I substituted fried green beans and onion rings.",positive,0/2/3/0,0.02 / 0.96 / 0.01,0.10 / 0.78 / 0.12
+r1-0063421,hard_confident_error_3of5,I went here twice the past weekend.,positive,0/2/3/0,0.00 / 0.95 / 0.04,0.03 / 0.80 / 0.17
+r1-0063554,hard_confident_error_3of5,with an attitude!,neutral,1/3/0/1,0.96 / 0.03 / 0.01,0.76 / 0.17 / 0.07
+r1-0064024,hard_confident_error_3of5,"Nooooo, siree!",negative,3/2/0/0,0.06 / 0.91 / 0.03,0.16 / 0.73 / 0.11
+r1-0064101,hard_confident_error_3of5,"The other plate that was ordered was the 4 deuces...2 eggs, 2 pancakes, 2 sausage links and 2 strips of bacon.",positive,0/2/3/0,0.00 / 0.98 / 0.01,0.04 / 0.85 / 0.11
+r1-0065982,hard_confident_error_3of5,"Any time we have something to go to downtown, I first see if there is an available reservation at Arrogant Butcher.",positive,0/1/3/1,0.00 / 0.91 / 0.09,0.04 / 0.76 / 0.20
+r1-0066252,hard_confident_error_3of5,I wasn't too sure about the purchase and no pressure was placed upon me whatsoever - I was told that the price & trade in would remain the same regardless of whether I bought today or once I've had time to think over the course of the next week.,neutral,0/3/2/0,0.01 / 0.07 / 0.92,0.07 / 0.22 / 0.71
+r1-0067067,hard_confident_error_3of5,"I had to loan him tools in order to complete some of the work (air compressor, gun, driver etc.",negative,3/0/2/0,0.01 / 0.97 / 0.02,0.07 / 0.80 / 0.12
+r1-0067845,hard_confident_error_3of5,"The Future
+This particular location has turned over so many times in the last 7 years.",negative,3/2/0/0,0.04 / 0.92 / 0.04,0.13 / 0.72 / 0.15
+r1-0068730,hard_confident_error_3of5,"Her first response was fairly quick, within a couple days, I explained what I was looking for and our family.",neutral,0/3/2/0,0.00 / 0.02 / 0.98,0.03 / 0.11 / 0.86
+r1-0069063,hard_confident_error_3of5,This place is more for group seating.,positive,0/2/3/0,0.02 / 0.95 / 0.02,0.08 / 0.80 / 0.12
+r1-0069550,hard_confident_error_3of5,LIKE WHAT.,positive,0/1/3/1,0.01 / 0.98 / 0.01,0.14 / 0.79 / 0.07
+r1-0069921,hard_confident_error_3of5,The lady put up a huge fight in the salon.,positive,1/0/3/1,0.91 / 0.08 / 0.01,0.77 / 0.16 / 0.07
+r1-0070166,hard_confident_error_3of5,Not much fun to have sand if you can't get out of the sun to cool off.,neutral,2/3/0/0,0.94 / 0.05 / 0.01,0.80 / 0.15 / 0.05
+r1-0071038,hard_confident_error_3of5,The McDowell entrance is not left turn friendly.,positive,1/1/3/0,0.99 / 0.01 / 0.00,0.87 / 0.09 / 0.05
+r1-0072162,hard_confident_error_3of5,I am getting engaged and wanted pretty nails!,positive,0/2/3/0,0.00 / 0.90 / 0.09,0.04 / 0.69 / 0.28
+r1-0074158,hard_confident_error_3of5,More for the experience.,positive,0/2/3/0,0.01 / 0.90 / 0.08,0.05 / 0.76 / 0.19
+r1-0074508,hard_confident_error_3of5,It is not the taco bell craps.,negative,3/1/0/1,0.08 / 0.91 / 0.02,0.17 / 0.74 / 0.09
+r1-0075132,hard_confident_error_3of5,I bought my bearded dragon here when he was 2 months old.,positive,2/0/3/0,0.00 / 0.96 / 0.04,0.03 / 0.80 / 0.17
+r1-0075339,hard_confident_error_3of5,I was ready to purchase on the spot.,positive,0/2/3/0,0.00 / 0.91 / 0.09,0.04 / 0.76 / 0.21
+r1-0075555,hard_confident_error_3of5,PS...still effing here.,neutral,2/3/0/0,0.97 / 0.02 / 0.01,0.83 / 0.09 / 0.08
+r1-0075591,hard_confident_error_3of5,Every other dealership i have visited for service in the past made me feel at home and i was comfortable striking a conversation when my vehicle was in service and this place seemed to forget who i was when i walked out the door with the keys.,negative,3/1/0/1,0.04 / 0.00 / 0.96,0.16 / 0.05 / 0.78
+r1-0075830,hard_confident_error_3of5,"I have feared that this secret would get out to the masses for years and have held back on giving her a review, just in case availability became an issue.",positive,0/0/3/2,0.05 / 0.93 / 0.02,0.17 / 0.73 / 0.10
+r1-0076395,hard_confident_error_3of5,"After we got past that area though, the difficulty level was manageable.",neutral,0/3/1/1,0.01 / 0.08 / 0.91,0.16 / 0.22 / 0.62
+r1-0076631,hard_confident_error_3of5,"When he came to give the estimate, I showed him an issue that we'd had with the weight of our claw foot tub cracking the previous tile.",negative,3/2/0/0,0.07 / 0.92 / 0.01,0.22 / 0.71 / 0.08
+r1-0076972,hard_confident_error_3of5,The focus is on food and service.,positive,0/2/3/0,0.00 / 0.95 / 0.05,0.02 / 0.77 / 0.21
+r1-0077041,hard_confident_error_3of5,When can I come back?,positive,0/2/3/0,0.01 / 0.94 / 0.05,0.12 / 0.74 / 0.15
+r1-0077474,hard_confident_error_3of5,On top of the rest of the normal stuff we deal with in our day!,negative,3/2/0/0,0.02 / 0.93 / 0.05,0.12 / 0.71 / 0.17
+r1-0077482,hard_confident_error_3of5,I would love nothing more than to be able to say Bowl of Greens is a great place to go.,negative,3/0/2/0,0.05 / 0.03 / 0.92,0.12 / 0.10 / 0.78
+r1-0078196,hard_confident_error_3of5,Very similar to PF....aws flav.,positive,0/2/3/0,0.01 / 0.94 / 0.05,0.04 / 0.79 / 0.17
+r1-0078957,hard_confident_error_3of5,We had dinner on a Friday night at around 8:00.,positive,1/1/3/0,0.00 / 0.97 / 0.03,0.02 / 0.85 / 0.13
+r1-0078989,hard_confident_error_3of5,Stopped in for the lunch special.,positive,0/2/3/0,0.00 / 0.96 / 0.04,0.02 / 0.82 / 0.15
+r1-0079679,hard_confident_error_3of5,But in case you have to take out go across the restaurant and get a disposable cooler and ice and ure good.,neutral,0/3/2/0,0.01 / 0.06 / 0.93,0.05 / 0.21 / 0.74
+r1-0080040,hard_confident_error_3of5,I ordered the Halibut which came with 2 shrimp and a tomato chorizo sauce.,positive,1/1/3/0,0.00 / 0.98 / 0.02,0.03 / 0.85 / 0.12
+r1-0080125,hard_confident_error_3of5,I decided to try it for a quick drink on Cinco de Mayo before dinner.,positive,1/0/3/1,0.00 / 0.96 / 0.04,0.03 / 0.79 / 0.19
+r1-0080524,hard_confident_error_3of5,I have had a lot of dental work in my 32 years of life.,negative,3/2/0/0,0.00 / 0.96 / 0.04,0.05 / 0.80 / 0.15
+r1-0081182,hard_confident_error_3of5,"Well, they are.",positive,0/2/3/0,0.01 / 0.97 / 0.02,0.06 / 0.80 / 0.14
+r1-0081329,hard_confident_error_3of5,"My acrylic nails were crooked, too long, and very thick.",neutral,0/3/2/0,0.96 / 0.04 / 0.00,0.79 / 0.17 / 0.04
+r1-0082447,hard_confident_error_3of5,"Be attentive, constantly observe your customers to see if they need booze or more food and smile from ear to ear.",neutral,1/3/1/0,0.02 / 0.04 / 0.95,0.06 / 0.13 / 0.81
+r1-0082570,hard_confident_error_3of5,"Made a big reservation (28 people) during CES, on what was I believe their 6th night of service, which means we had approximately half of the restaurant.",positive,1/1/3/0,0.00 / 0.93 / 0.06,0.05 / 0.74 / 0.20
+r1-0083214,hard_confident_error_3of5,Went here 3 times and tried different things.,positive,0/2/3/0,0.00 / 0.94 / 0.05,0.03 / 0.75 / 0.22
+r1-0084241,hard_confident_error_3of5,We remind her we need our silverware.,negative,3/2/0/0,0.02 / 0.96 / 0.01,0.15 / 0.76 / 0.09
+r1-0084309,hard_confident_error_3of5,We would have enjoyed watching the magic happen.,neutral,0/3/2/0,0.01 / 0.06 / 0.92,0.06 / 0.18 / 0.76
+r1-0084548,hard_confident_error_3of5,We were seated in a booth that had its own flat-screen TV.,positive,0/2/3/0,0.00 / 0.90 / 0.10,0.03 / 0.67 / 0.30
+r1-0084906,hard_confident_error_3of5,We saw the reviews and had to try.,positive,0/2/3/0,0.00 / 0.94 / 0.05,0.03 / 0.75 / 0.21
+r1-0085458,hard_confident_error_3of5,Free coffee with liquor at the tables next time!,neutral,0/3/2/0,0.01 / 0.03 / 0.96,0.04 / 0.13 / 0.84
+r1-0085463,hard_confident_error_3of5,Noticed a roof leak couple of weeks ago.,negative,3/2/0/0,0.08 / 0.92 / 0.01,0.26 / 0.68 / 0.06
+r1-0087148,hard_confident_error_3of5,no wait.,neutral,0/3/1/1,0.01 / 0.06 / 0.94,0.04 / 0.23 / 0.73
+r1-0087160,hard_confident_error_3of5,"But alas, they no longer kept the truffles, even as special treats.",neutral,2/3/0/0,0.98 / 0.02 / 0.00,0.84 / 0.10 / 0.06
+r1-0087645,hard_confident_error_3of5,"Well, I was wrong.",negative,3/2/0/0,0.05 / 0.94 / 0.01,0.19 / 0.76 / 0.06
+r1-0089065,hard_confident_error_3of5,Saw it come out and sit at the counter for 7 minutes before walking over and asking for the Mgr.,negative,3/1/0/1,0.06 / 0.92 / 0.02,0.12 / 0.76 / 0.12
+r1-0089483,hard_confident_error_3of5,Not a great combo when you are trying to sober up after a hard night of partying!,neutral,2/3/0/0,0.98 / 0.01 / 0.00,0.84 / 0.08 / 0.07
+r1-0090592,hard_confident_error_3of5,"So, it wasn't just us.",negative,3/2/0/0,0.02 / 0.97 / 0.01,0.13 / 0.81 / 0.06
+r1-0091893,hard_confident_error_3of5,It's like she had never done it in her life.,negative,3/1/1/0,0.01 / 0.92 / 0.06,0.07 / 0.74 / 0.19
+r1-0091958,hard_confident_error_3of5,Chillers are $2.75 for a small during Happy Hour.,positive,0/2/3/0,0.01 / 0.96 / 0.03,0.07 / 0.81 / 0.12
+r1-0092015,hard_confident_error_3of5,Next time we will try seating at the back patio in warm weather.,positive,0/2/3/0,0.01 / 0.98 / 0.02,0.12 / 0.74 / 0.14
+r1-0092968,hard_confident_error_3of5,"We were in the mood for pizza but we felt like ordering something of a higher caliber than our usual go-to, Pizza Pizza, so we figured we'd give Pizzaiolo a shot.",positive,0/2/3/0,0.00 / 0.92 / 0.08,0.04 / 0.69 / 0.26
+r1-0093493,hard_confident_error_3of5,And they just used their master key and came into my apartment.,negative,3/2/0/0,0.06 / 0.90 / 0.04,0.11 / 0.77 / 0.12
+r1-0094378,hard_confident_error_3of5,The first item pick up jicama the other was rutabaga.,positive,1/0/3/1,0.00 / 0.98 / 0.02,0.04 / 0.83 / 0.13
+r2-0000643,hard_confident_error_3of5,He wore the finest array of beige.,neutral,0/3/2/0,0.00 / 0.01 / 0.99,0.02 / 0.07 / 0.91
+r2-0001776,hard_confident_error_3of5,People love being taken care of.,neutral,0/3/2/0,0.01 / 0.04 / 0.95,0.04 / 0.13 / 0.84
+r2-0004755,hard_confident_error_3of5,It's the perfect place to go when your idea of comfort and safety is a night at the Bates Motel.,negative,3/1/1/0,0.05 / 0.01 / 0.95,0.16 / 0.06 / 0.78
+r2-0005005,hard_confident_error_3of5,"If you're seeking a great hangout and wonderful business citizens, keep searching.",negative,3/2/0/0,0.02 / 0.03 / 0.95,0.06 / 0.13 / 0.81
+r2-0005910,hard_confident_error_3of5,"About love, about what's ""romantic."" Look at so many of the so-called romantic figures in books and movies.",negative,3/1/1/0,0.02 / 0.92 / 0.06,0.17 / 0.68 / 0.14
+r2-0006592,hard_confident_error_3of5,"They have plenty of seats with great views, we got put in the corner.",negative,3/1/0/1,0.01 / 0.01 / 0.98,0.05 / 0.11 / 0.84
+r2-0007336,hard_confident_error_3of5,"My son and I wanted to try this place, why I'm not sure.",negative,3/2/0/0,0.01 / 0.95 / 0.04,0.12 / 0.73 / 0.16
+r2-0007814,hard_confident_error_3of5,How useless it is to spread a net where every bird can see it,neutral,2/3/0/0,0.92 / 0.08 / 0.00,0.75 / 0.21 / 0.04
+r2-0008846,hard_confident_error_3of5,(Recommendation: I would cherish them to serve a few flames and knishes!),neutral,0/3/2/0,0.05 / 0.02 / 0.93,0.08 / 0.13 / 0.78
+r2-0008970,hard_confident_error_3of5,"My mom's on a fixed budget, and she doesn't have $39 to throw money.",negative,3/2/0/0,0.07 / 0.92 / 0.01,0.23 / 0.69 / 0.08
+r2-0009031,hard_confident_error_3of5,everything we had not was delicious.,negative,3/0/1/1,0.03 / 0.00 / 0.97,0.11 / 0.02 / 0.87
+r2-0009538,hard_confident_error_3of5,"Come by and try Almaza beer, You may actually be the first to like it",negative,3/0/1/1,0.00 / 0.01 / 0.99,0.02 / 0.07 / 0.91
+r2-0010383,hard_confident_error_3of5,congraglation,positive,0/2/3/0,0.03 / 0.94 / 0.03,0.15 / 0.75 / 0.10
+r2-0011007,hard_confident_error_3of5,I've made better smoothies out of my own kitchen. They are always good.,negative,3/0/0/2,0.00 / 0.00 / 0.99,0.07 / 0.03 / 0.90
+r2-0011630,hard_confident_error_3of5,"I was seated and given the lunch menu, which was covered in syrup and bacon bits.",negative,3/1/1/0,0.00 / 0.94 / 0.06,0.04 / 0.72 / 0.23
+r2-0013952,hard_confident_error_3of5,"Rob, our waiter, did a horrible job of not making me want to tip for great service.",positive,2/0/3/0,0.98 / 0.00 / 0.02,0.87 / 0.02 / 0.11
+r2-0014702,hard_confident_error_3of5,"If we do have to hit the old place, we're just going to stay on the south strip and head down here.",positive,0/2/3/0,0.00 / 0.94 / 0.06,0.07 / 0.76 / 0.18
+r2-0015270,hard_confident_error_3of5,we decided after a long conversation to go to a different restaurant,negative,3/2/0/0,0.02 / 0.97 / 0.01,0.16 / 0.74 / 0.09
+r2-0016120,hard_confident_error_3of5,Probably one of the most ordinary Kawaii stores I've been in.,negative,3/1/0/1,0.05 / 0.90 / 0.05,0.14 / 0.66 / 0.20
+r2-0016277,hard_confident_error_3of5,"They also had an acrobatics show later in the night, do miss it!",negative,3/0/2/0,0.00 / 0.01 / 0.98,0.03 / 0.10 / 0.87
+r2-0016314,hard_confident_error_3of5,Don't pass by this establishment.,positive,2/0/3/0,0.95 / 0.05 / 0.01,0.74 / 0.20 / 0.06
+r2-0016836,no_majority,The fact that I cannot even get into the place at lunch is a symptom of why I want to go!,,0/1/2/2,0.31 / 0.02 / 0.66,0.31 / 0.06 / 0.63
+r2-0006889,no_majority,"We noticed another group that got a lot of service and attention, and their food order was taken quickly.",,0/2/2/1,0.00 / 0.00 / 0.99,0.05 / 0.08 / 0.87
+r1-0050452,no_majority,"On the way home from running errands today, we got a flat tire in the middle of rush hour on the northbound 51, near Thomas.",,2/1/0/2,0.21 / 0.78 / 0.01,0.33 / 0.61 / 0.05
+r2-0017734,no_majority,This cute little hotel's prices are definitely not on par with 5-star options.,,2/1/1/1,0.10 / 0.01 / 0.89,0.24 / 0.04 / 0.72
+r1-0029049,no_majority,"Chips didn't do anything for me, but I did not visit for the chips.",,2/0/1/2,0.88 / 0.11 / 0.01,0.70 / 0.22 / 0.08
+r2-0008793,no_majority,The restaurant had a mask only policy at least.,,1/1/1/2,0.17 / 0.47 / 0.36,0.19 / 0.36 / 0.46
+r1-0048894,no_majority,"The kalbi and fish were good, but nothing extraordinary.",,2/0/1/2,0.01 / 0.00 / 0.99,0.18 / 0.03 / 0.79
+r1-0081698,no_majority,"I'm not sure if there were hooks on tables or the bar rail, if so great, but if not, it would be nice because I had no where to put my purse.",,2/2/0/1,0.75 / 0.10 / 0.15,0.43 / 0.18 / 0.39
+r2-0009197,no_majority,Although this is the best Korean bbq place I have been to it was over two hours wait.,,1/1/1/2,0.76 / 0.01 / 0.24,0.64 / 0.03 / 0.32
+r1-0088033,no_majority,"Oftentimes you see over time, that the quality diminishes along with the portion sizes and then it's no longer the place you fell in love with.",,2/2/0/1,0.99 / 0.01 / 0.01,0.82 / 0.08 / 0.10
+r1-0013025,no_majority,Not really a pudding but more of a cake and not on the advertised Menu.,,2/2/1/0,0.13 / 0.84 / 0.03,0.32 / 0.57 / 0.11
+r1-0082147,no_majority,I like this place but they closed without notice today.,,2/0/1/2,0.79 / 0.01 / 0.20,0.63 / 0.06 / 0.31
+r1-0001534,no_majority,"Seriously, that's a lotta mushroom!",,2/2/1/0,0.03 / 0.23 / 0.74,0.07 / 0.32 / 0.61
+r1-0002812,no_majority,"However, when I mentioned that my drink was shaken to the manager, he proudly announced that they always shake their Manhattan.",,1/2/2/0,0.04 / 0.25 / 0.71,0.08 / 0.32 / 0.60
+r1-0034928,no_majority,I cancelled my party there and quickly asked Jesse at Final Round if he could accommodate 40-50 people in short notice and he said absolutely.,,0/2/2/1,0.01 / 0.31 / 0.68,0.04 / 0.32 / 0.64
+r1-0071962,no_majority,We don't get the overly fancy rolls so we order off the menu.,,1/2/0/2,0.06 / 0.91 / 0.03,0.18 / 0.70 / 0.12
+r2-0014378,no_majority,I'm unsure whether the food will be hot or not.,,2/1/0/2,0.39 / 0.60 / 0.01,0.49 / 0.45 / 0.06
+r1-0014397,no_majority,"Sometimes I don't want a burrito infused with nine different cuisines, I just want Americanized Mexican food served with copious amounts of refried beans and rice.",,0/2/1/2,0.03 / 0.94 / 0.04,0.18 / 0.68 / 0.15
+r1-0018803,no_majority,It doesn't bother me too much but my friends seemed to be really disgusted.,,2/2/0/1,0.97 / 0.02 / 0.01,0.87 / 0.07 / 0.06
+r1-0085935,no_majority,"Traveling in from out of town, that wasn't something I wanted to mess with.",,2/2/1/0,0.80 / 0.20 / 0.01,0.54 / 0.40 / 0.05
+r1-0013545,no_majority,"Seating arrangements it is like you are sitting on top of
+people and you could hear all conversations.",,2/1/1/1,0.59 / 0.24 / 0.17,0.57 / 0.24 / 0.19
+r1-0003474,no_majority,My biggest fear was being reprimanded for the lack of care I may have had for my teeth and not once was that mentioned.,,2/0/2/1,0.14 / 0.02 / 0.84,0.28 / 0.07 / 0.66
+r2-0005521,no_majority,"Oh well, next time I will know and choose differently.",,2/2/1/0,0.18 / 0.80 / 0.03,0.30 / 0.61 / 0.09
+r1-0010471,no_majority,"Alcohol is a bit pricey, so if you're looking to relive your days in Seoul - pregame before coming to eat and then rent a Karaoke room next door.",,1/1/1/2,0.66 / 0.32 / 0.02,0.64 / 0.22 / 0.14
+r1-0045377,no_majority,"Estella booked my husband for the first available appointment (Aug.5,2016) after he experienced horrible pain from a cracked molar down to the gum!!",,1/2/0/2,0.28 / 0.24 / 0.49,0.25 / 0.29 / 0.46
+r1-0049834,no_majority,I can't get over how sick it looks!,,1/0/2/2,0.94 / 0.02 / 0.04,0.82 / 0.09 / 0.09
+r1-0054875,no_majority,"The weather was nasty, so comfort food from Luigi's seemed the perfect option.",,0/2/2/1,0.02 / 0.40 / 0.58,0.07 / 0.26 / 0.67
+r2-0014810,no_majority,"Although it gets a lot of traffic because of its convenient location, the food itself is bad.",,2/1/0/2,0.99 / 0.00 / 0.01,0.85 / 0.02 / 0.12
+r1-0086431,no_majority,Not once did I even have a moment to question where one was because they were always there grabbing orders or requests.,,2/1/2/0,0.36 / 0.09 / 0.54,0.42 / 0.17 / 0.41
+r1-0032129,no_majority,My girlfriend and I have had our fair share of crappy service where we've been forgotten about and dismissed.,,2/2/1/0,0.98 / 0.01 / 0.01,0.81 / 0.12 / 0.07
+r1-0034489,no_majority,"I mean I've had my fair share of cookies and creme cookies, but they have cookies with Oreos stuff in the middles.",,0/2/2/1,0.10 / 0.54 / 0.37,0.14 / 0.45 / 0.41
+r1-0054747,no_majority,Had the special which included a shredded beef taco and enchilada.,,1/2/2/0,0.00 / 0.97 / 0.03,0.02 / 0.81 / 0.16
+r1-0028329,no_majority,Holy mole!,,2/2/1/0,0.08 / 0.78 / 0.13,0.14 / 0.63 / 0.23
+r1-0080355,no_majority,"I told my mother about it, and she looked into alternatives.",,2/2/0/1,0.02 / 0.91 / 0.08,0.11 / 0.64 / 0.25
+r1-0012188,no_majority,No two dishes tasted the same even the tuna dishes we ordered were different.,,2/2/1/0,0.30 / 0.45 / 0.25,0.42 / 0.36 / 0.23
+r1-0057583,no_majority,Problem is finding her ones she wont destroy in 20 minutes.,,2/2/0/1,0.75 / 0.19 / 0.06,0.61 / 0.24 / 0.15
+r2-0005814,no_majority,"This is the second time coming here, and I didn't expect to be disappointed.",,2/1/1/1,0.73 / 0.12 / 0.15,0.51 / 0.19 / 0.30
+r1-0043476,no_majority,Of course my fireplace gas logs broke just when it was going to be 32°.,,2/1/2/0,0.64 / 0.35 / 0.01,0.60 / 0.35 / 0.06
+r1-0080332,no_majority,"(WARNING: the scent of the all dressed bagels will seep into everything and make everything smell like it, so make sure you get them packaged separately).",,2/1/1/1,0.92 / 0.06 / 0.02,0.70 / 0.20 / 0.10
+r1-0032663,no_majority,"At first he said that he couldn't, then HE CALLED ME BACK and said ""I have great news!",,1/0/2/2,0.03 / 0.15 / 0.82,0.12 / 0.19 / 0.69
+r2-0000697,no_majority,Come here to enjoy the taste of Mall food at fine dining prices.,,2/1/2/0,0.01 / 0.01 / 0.98,0.05 / 0.09 / 0.86
+r1-0079047,no_majority,"So to fix their mistake, they give us a nicer suite.",,0/1/2/2,0.03 / 0.04 / 0.93,0.17 / 0.11 / 0.72
+r1-0071876,no_majority,"it's just......AHHH.....it's got THIN crispy batter and when you bite into it, it's not chewy that you just get a clean bite of it.",,1/2/2/0,0.06 / 0.02 / 0.92,0.13 / 0.10 / 0.77
+r1-0005901,no_majority,"I used Budget Movers three times in a year, due to some difficult and unfortunate events.",,0/2/2/1,0.22 / 0.76 / 0.02,0.35 / 0.55 / 0.09
+r2-0000122,no_majority,no cant with this food.,,2/2/1/0,0.20 / 0.24 / 0.56,0.28 / 0.33 / 0.38
+r1-0028003,no_majority,"It reminded me more of an egg quesadilla, and it came with a heaping side of breakfast potatoes.",,1/2/2/0,0.01 / 0.88 / 0.11,0.05 / 0.67 / 0.28
+r1-0038261,no_majority,"After my tests were done, the ""stains"" were gone.",,2/2/1/0,0.05 / 0.39 / 0.56,0.11 / 0.49 / 0.40
+r1-0025103,no_majority,He did and he shaped the new nail completely different than the others.,,2/2/0/1,0.04 / 0.70 / 0.26,0.07 / 0.59 / 0.33
+r1-0071478,no_majority,I'm currently rehabbing from them and trying to stay away but it's hard.,,1/1/2/1,0.84 / 0.12 / 0.04,0.68 / 0.22 / 0.10
+r1-0090144,no_majority,They gave soy sauce and wasabi dipping sauce also which was a bit unusual.,,1/1/1/2,0.19 / 0.69 / 0.12,0.20 / 0.55 / 0.25
+r1-0088097,soft_uncertain_5of5,I wish the rating system for Yelp went to ELEVEN.,positive,0/0/5/0,0.36 / 0.28 / 0.36,0.34 / 0.34 / 0.33
+r1-0037422,soft_uncertain_5of5,Water is $5.00 there!!,negative,5/0/0/0,0.35 / 0.36 / 0.30,0.35 / 0.32 / 0.33
+r1-0054921,soft_uncertain_5of5,Never had this problem at another location.,negative,5/0/0/0,0.30 / 0.30 / 0.40,0.33 / 0.31 / 0.36
+r1-0082425,soft_uncertain_5of5,Stop looking for other places to eat.,positive,0/0/5/0,0.55 / 0.25 / 0.20,0.38 / 0.28 / 0.35
+r1-0040295,soft_uncertain_5of5,"This resulted in incredibly large, chewy chunks.",negative,5/0/0/0,0.44 / 0.22 / 0.33,0.28 / 0.39 / 0.33
+r2-0016351,soft_uncertain_5of5,Yes I'm a pretty sure staff stay after just to service us.,positive,0/0/5/0,0.29 / 0.34 / 0.37,0.26 / 0.43 / 0.31
+r1-0024838,soft_uncertain_5of5,It would blow up there.,neutral,0/5/0/0,0.29 / 0.60 / 0.11,0.30 / 0.44 / 0.26
+r1-0048020,soft_uncertain_5of5,"Why waste time with the DMV, seriously, have you ever had a great trip to the DMV???",negative,5/0/0/0,0.47 / 0.19 / 0.35,0.33 / 0.24 / 0.44
+r1-0047259,soft_uncertain_5of5,Find me a better corn dog or chili cheese dog in Arizona.,positive,0/0/5/0,0.48 / 0.22 / 0.29,0.46 / 0.30 / 0.24
+r1-0009942,soft_uncertain_5of5,I dont know a lot about cars but that is definitely something that shouldn't be missing!,negative,5/0/0/0,0.11 / 0.32 / 0.57,0.21 / 0.42 / 0.37
+r1-0079116,soft_uncertain_5of5,"Someone ""ahem"" almost got a marriage proposal that day & it wasn't me.",neutral,0/5/0/0,0.30 / 0.52 / 0.19,0.35 / 0.44 / 0.21
+r2-0001930,soft_uncertain_5of5,The noise was loud and soft from them,neutral,0/5/0/0,0.32 / 0.30 / 0.38,0.32 / 0.22 / 0.46
+r1-0025393,soft_uncertain_5of5,"You go to Panda express and they salt the crap out of your food, that's called Americanized.",negative,5/0/0/0,0.63 / 0.20 / 0.17,0.48 / 0.24 / 0.28
+r1-0072563,soft_uncertain_5of5,Not to mention - the milkshake came in a massive metal 'mixer' that contained enough to re-fill my Old Style milkshake glass about 3.5 times.,positive,0/0/5/0,0.35 / 0.11 / 0.54,0.29 / 0.23 / 0.48
+r1-0010244,soft_uncertain_5of5,The place was fairly busy when we arrived and completely full by the time we got our food.,neutral,0/5/0/0,0.11 / 0.68 / 0.21,0.22 / 0.48 / 0.30
+r1-0066002,soft_uncertain_5of5,"(NOTE: If you order abnormal sized ice cream sandwich, you can actually eat it like a sandwich.",neutral,0/5/0/0,0.11 / 0.59 / 0.31,0.18 / 0.43 / 0.39
+r1-0053886,soft_uncertain_5of5,She also removed our chicken lettuce wraps from the table before we finished.,negative,5/0/0/0,0.72 / 0.11 / 0.17,0.50 / 0.30 / 0.21
+r1-0000729,soft_uncertain_5of5,"It may have been a fluke, but it didn't remind me of a California roll at all.",negative,5/0/0/0,0.12 / 0.34 / 0.54,0.18 / 0.44 / 0.38
+r2-0000880,soft_uncertain_5of5,we absolutely will ask for something to be done.,neutral,0/5/0/0,0.18 / 0.71 / 0.10,0.28 / 0.50 / 0.21
+r1-0090293,soft_uncertain_5of5,"I've never felt like I've intruded on anyone's conversation by accident, nor have I ever felt it happen to me.",neutral,0/5/0/0,0.12 / 0.44 / 0.44,0.18 / 0.35 / 0.47
+r1-0024058,soft_uncertain_5of5,"Maybe one more notch lower would have worked though, we were pretty close.",neutral,0/5/0/0,0.50 / 0.38 / 0.12,0.51 / 0.25 / 0.23
+r1-0057164,soft_uncertain_5of5,When it arrived the smell was just.....well just AMAZEBALLS!,positive,0/0/5/0,0.24 / 0.10 / 0.66,0.33 / 0.18 / 0.49
+r1-0038825,soft_uncertain_5of5,"Our orders were brought out by multiple servers, busboys, manager, and even a chef at one time.",neutral,0/5/0/0,0.29 / 0.42 / 0.28,0.17 / 0.47 / 0.36
+r1-0022129,soft_uncertain_5of5,Paid next door neighbor to pick it up!,neutral,0/5/0/0,0.27 / 0.62 / 0.11,0.33 / 0.49 / 0.18
+r2-0014659,soft_uncertain_5of5,"The more you bleed, the more you gain!",neutral,0/5/0/0,0.07 / 0.56 / 0.37,0.15 / 0.42 / 0.43
+r1-0045395,soft_uncertain_5of5,"Also, I never thought anyone could screw up Buffalo wings.",negative,5/0/0/0,0.54 / 0.30 / 0.16,0.49 / 0.34 / 0.17
+r1-0073733,soft_uncertain_5of5,Dave the owner was upstairs in his beauty salon working which is on the second floor level of this location so basically he came down greeted me with a hug and told me to make myself at home and went sauntering back up the stairs.,positive,0/0/5/0,0.09 / 0.25 / 0.66,0.17 / 0.32 / 0.50
+r1-0040766,soft_uncertain_5of5,I couldn't wait to get out of her chair.,negative,5/0/0/0,0.57 / 0.17 / 0.26,0.52 / 0.19 / 0.28
+r1-0092440,soft_uncertain_5of5,In no way does 80 On Gibson deserve the flak that it gets.,positive,0/0/5/0,0.30 / 0.10 / 0.60,0.35 / 0.16 / 0.49
+r1-0081738,soft_uncertain_5of5,And the food tastes how you'd assume Taco Bell would taste like.,neutral,0/5/0/0,0.28 / 0.25 / 0.47,0.20 / 0.27 / 0.53
+r2-0013699,soft_uncertain_5of5,He's really good at being late whenever we need him most.,negative,5/0/0/0,0.52 / 0.03 / 0.45,0.46 / 0.15 / 0.39
+r1-0053068,soft_uncertain_5of5,This rating should be way higher.,positive,0/0/5/0,0.35 / 0.09 / 0.55,0.25 / 0.21 / 0.54
+r1-0040606,soft_uncertain_5of5,Its just all u can eat.,neutral,0/5/0/0,0.18 / 0.62 / 0.20,0.20 / 0.54 / 0.26
+r1-0085310,soft_uncertain_5of5,I need more of there home cooking.,positive,0/0/5/0,0.11 / 0.39 / 0.50,0.20 / 0.26 / 0.54
+r1-0008115,soft_uncertain_5of5,Someone needs to get this one at the same level as the ones in Chicago!,neutral,0/5/0/0,0.24 / 0.13 / 0.62,0.29 / 0.18 / 0.53
+r1-0052134,soft_uncertain_5of5,You don't get that roller coaster feeling on the free fall.,negative,5/0/0/0,0.11 / 0.50 / 0.38,0.14 / 0.46 / 0.40
+r1-0026695,soft_uncertain_5of5,"We did that the first night and when we woke up, we were thinking it was maybe 10am when it was actually 1pm!",neutral,0/5/0/0,0.11 / 0.62 / 0.27,0.16 / 0.51 / 0.33
+r1-0076858,soft_uncertain_5of5,"Just got my face waxed here, I was really nervous due to a bad waxing experience I had in the past at another place.",neutral,0/5/0/0,0.13 / 0.82 / 0.05,0.38 / 0.48 / 0.14
+r1-0008453,soft_uncertain_5of5,Maybe you should have gotten your $1.50 cupcake from albertsons bud.,neutral,0/5/0/0,0.42 / 0.49 / 0.09,0.30 / 0.53 / 0.17
+r1-0005397,soft_uncertain_5of5,This is mostly an inside joke....or an outside joke if you're in Madison and know the band Brown Derby (the lead singer looks JUST LIKE HIM...it's like he was reincarnated as a gringo version of him).,neutral,0/5/0/0,0.06 / 0.83 / 0.12,0.22 / 0.56 / 0.22
+r2-0009605,soft_uncertain_5of5,"She's in the wrong industry, I say prison guards will be a great career choice for her.",negative,5/0/0/0,0.52 / 0.07 / 0.41,0.47 / 0.13 / 0.39
+r1-0020447,soft_uncertain_5of5,"I almost said nevermind, but I'm so glad I didn't.",positive,0/0/5/0,0.09 / 0.23 / 0.68,0.17 / 0.28 / 0.55
+r1-0088061,soft_uncertain_5of5,"In addition, get your staff on the same page... actually you know what?",negative,5/0/0/0,0.78 / 0.17 / 0.05,0.51 / 0.34 / 0.14
+r1-0041590,soft_uncertain_5of5,I had such a hard time deciding what I wanted to eat since they had so many items on their menu.,neutral,0/5/0/0,0.05 / 0.48 / 0.47,0.12 / 0.44 / 0.43
+r1-0048270,soft_uncertain_5of5,They are like flash fried!,neutral,0/5/0/0,0.16 / 0.43 / 0.41,0.12 / 0.45 / 0.43
+r1-0082955,soft_uncertain_5of5,BONUS this place is BYOB we didn't know this but our next visit we will be prepared.,positive,0/0/5/0,0.40 / 0.15 / 0.45,0.55 / 0.15 / 0.29
+r1-0053978,soft_uncertain_5of5,I am SUING THEM!,negative,5/0/0/0,0.09 / 0.20 / 0.71,0.13 / 0.35 / 0.52
+r2-0015624,soft_uncertain_5of5,We aren't from the western suburbs of Chicago my husband and I don't think this food is better than any Greek restaurant.,negative,5/0/0/0,0.49 / 0.05 / 0.47,0.56 / 0.16 / 0.29
+r1-0055922,soft_uncertain_5of5,The true character of a company is when you have to deal with the little things after the fact.,neutral,0/5/0/0,0.10 / 0.73 / 0.17,0.19 / 0.58 / 0.23
+r1-0052965,soft_uncertain_5of5,"Even for the ""magic skeptical"", Mac King is a well versed magician -- you will definitely be left wondering how he managed to do his version of the disappearing rabbit act (and the lesser known reappearing goldfish act )",positive,0/0/5/0,0.16 / 0.13 / 0.72,0.24 / 0.18 / 0.58

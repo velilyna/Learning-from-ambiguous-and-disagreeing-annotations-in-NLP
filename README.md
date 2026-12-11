@@ -5,7 +5,7 @@ Training data for NLP is usually labelled by several people, and their answers a
 In this project we study how annotator disagreement affects the training and evaluation of models, and whether taking label uncertainty into account gives an advantage.
 
 **Report:** [Report.pdf](Report.pdf)
-**Code:** [project17.ipynb](project17.ipynb) &nbsp; [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/velilyna/Learning-from-ambiguous-and-disagreeing-annotations-in-NLP/blob/main/project17.ipynb)
+**Code:** [project17.ipynb](project17.ipynb) · [Open in Colab](https://colab.research.google.com/github/velilyna/Learning-from-ambiguous-and-disagreeing-annotations-in-NLP/blob/main/project17.ipynb)
 
 ## Research questions
 
